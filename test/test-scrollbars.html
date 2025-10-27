@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scrollbar Fixer Test Page</title>
+    <style>
+      body {
+        font-family: sans-serif;
+        line-height: 1.5;
+        background: #f4f4f4;
+        margin: 0;
+        height: 200vh;
+      }
+
+      .container {
+        background: white;
+        border: 1px solid #ccc;
+        padding: 16px;
+        max-height: 300px;
+        overflow-y: auto;
+        box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+      }
+
+      h1 {
+        position: sticky;
+        top: 0;
+        background: white;
+        padding: 8px 0;
+        border-bottom: 1px solid #ddd;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Scrollbar Fixer Test Page</h1>
+    <p>
+      This page is designed to test the
+      <strong>Scrollbar Fixer</strong> extension. It has two scrollbars: one for
+      the whole page and one inside this container below.
+    </p>
+    <div class="container">
+      <h2>Inner Scrollable Container</h2>
+      <p>
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis nec justo
+        vitae justo tempor congue. Curabitur quis sagittis eros, in porttitor
+        dolor. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices
+        posuere cubilia curae; Cras feugiat, nulla non pharetra egestas, elit
+        lacus vestibulum orci, eget vulputate turpis orci vel metus.
+      </p>
+      <p>
+        Pellentesque habitant morbi tristique senectus et netus et malesuada
+        fames ac turpis egestas. Praesent dignissim nisl a odio congue, nec
+        imperdiet odio pharetra. Suspendisse vitae dapibus ex. Curabitur
+        gravida, nunc nec euismod posuere, lectus justo viverra justo, ut mattis
+        libero purus at velit.
+      </p>
+      <p>
+        Nunc a nibh id elit finibus cursus. Suspendisse potenti. Nulla facilisi.
+        Nam vel purus in neque efficitur vulputate ut nec metus. Sed vestibulum,
+        augue id fringilla imperdiet, justo urna aliquet metus, ut vehicula
+        justo magna id sapien. Etiam at sapien quis ipsum gravida vehicula.
+        Donec sit amet volutpat lacus.
+      </p>
+      <p>
+        Sed at ligula lorem. Integer non mi lectus. Nulla ut condimentum risus,
+        sed posuere orci. Aliquam accumsan, lorem nec eleifend dapibus, justo
+        libero tincidunt velit, a facilisis nunc nulla vel ligula.
+      </p>
+    </div>
+
+    <p>
+      Scroll both the main page and the inner box to verify that your extension
+      correctly offsets scrollbars.
+    </p>
+  </body>
+</html>
